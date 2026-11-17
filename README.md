@@ -1,5 +1,18 @@
 # Server Emulator
 
+## GitHub 协作维护与来源
+
+本仓库是 A21 服务端的 GitHub 协作维护入口：[xzq-xu/ServerS4A21](https://github.com/xzq-xu/ServerS4A21)。原始上游为 [rewio/ServerS4A21（GitGud）](https://gitgud.io/rewio/ServerS4A21)，原作者与贡献者署名、提交历史及 [MIT 许可证](LICENSE) 均保留。本仓库由下游维护，不代表原作者将项目正式迁移至 GitHub。
+
+2026-11-17 从原始上游 `master` 导入，基线提交为 `1870c85860375f7232a022b6b1b98e78cf840e4f`。GitHub 上另有第三方镜像；本仓直接保留上述 GitGud 上游历史，便于继续比对、合并和回馈。
+
+- 后续协作在本仓提交 [Issue](https://github.com/xzq-xu/ServerS4A21/issues) 和 [Pull Request](https://github.com/xzq-xu/ServerS4A21/pulls)，从最新 `master` 建立独立功能分支。
+- 同步上游使用单独分支，通过 PR 合入并保留双方有效改动；不强推覆盖协作历史。通用问题修复可整理后回馈原始上游，个人玩法与环境配置分开维护。
+- 本次仅导入公开上游源码并补充来源说明；本地尚未提交的账号管理等改动没有混入。客户端、PVF、玩家数据库、运行配置及凭据不随本次导入发布。
+- 本仓基线的游戏功能与运行条件以下方原说明和项目文档为准；源码同步不代表新增实机验收。
+
+同系列维护仓库：[70 S3A3](https://github.com/xzq-xu/Server-70s3a3) · [90 S5A3](https://github.com/xzq-xu/ServerS5A3) · [115US](https://github.com/xzq-xu/115US)。
+
 2D 横版动作游戏服务端模拟器，用于研究学习网络游戏服务端架构与协议。
 
 ## 协作
